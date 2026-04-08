@@ -1,0 +1,41 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env
+env/
+ENV/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# MacOS files
+.DS_Store
+
+# Logs and database files
+*.log
+*.sqlite3
+*.db
+
+# Pygame / game asset temporary files
+*.tmp
+*.temp
+
+# Build artifacts
+build/
+dist/
+
+# System files
+Thumbs.db
+
+# Optional: generated files
+*.bak
+*.swp
+*.swo
